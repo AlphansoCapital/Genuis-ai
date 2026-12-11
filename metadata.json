@@ -1,0 +1,6 @@
+{
+  "name": "LISTING GENIUS AI",
+  "description": "AI-powered Flipkart Listing Automation Platform — Create. Optimise. List. Dominate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
